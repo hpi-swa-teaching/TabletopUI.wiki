@@ -33,7 +33,8 @@
     `code] `
 
 13. Leerzeile zwischen super und eigentlichem Code: \
-`super initialize.`\ \
+`super initialize.`\
+\
 `code`
 
 14. Leerzeile vor dem Return und Leerzeichen nach dem `^`-Zeichen 
