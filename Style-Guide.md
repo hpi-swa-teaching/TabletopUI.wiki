@@ -15,15 +15,15 @@
 6. Konstruktoren nicht mit with:with:with:...sondern withPosition: aPoint name: aString etc.
 7. Keine Datentypen in Methodennamen 
 
-8. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt): 
-` objekt `
-    `methode1; `
-    `methode2`
+8. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt):\ 
+` objekt `\
+    `methode1; `\
+    `methode2`\
 9. Cascades immer wenn nötig benutzen 
 
 10. Bei Blöcken keine Leerzeichen zwischen Blockinhalt und Blockklammern. 
 
-11. In Schleifen haben Variablen auch die Vorsilbe “a” oder “an” (wie in Parametern) 
+11. In Schleifen haben Variablen auch die Vorsilbe “a” oder “an” (wie in Parametern) \
  Bsp: `self submorphs do: [:aMorph | …]` und nicht `self submorphs do: [:morph | ...]` 
 
 12. Klammern bei Code über mehrere Zeilen wie folgt: (Smalltalk-style brackets) 
