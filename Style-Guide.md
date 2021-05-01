@@ -33,8 +33,7 @@
     `code] `
 
 13. Leerzeile zwischen super und eigentlichem Code: \
-`super initialize.`
- `\`
+`super initialize.`\\
 `code`
 
 14. Leerzeile vor dem Return und Leerzeichen nach dem `^`-Zeichen 
@@ -44,11 +43,11 @@
 
 16. False / True-Statements: \
 `(expression) ifTrue: [	 `\
-	`code]. `\
+    `code]. `\
 `ifFalse: [ `\
-	`code] `
+    `code] `
 
 17. logische and-and-Verknüpfungen: \
 `(expression) and: [	 `\
-	`expression] and: [ `\
-	`expression]`
+    `expression] and: [ `\
+    `expression]`
