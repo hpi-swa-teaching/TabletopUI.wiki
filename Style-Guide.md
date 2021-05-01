@@ -16,8 +16,7 @@
 
 7. Keine Datentypen in Methodennamen 
 
-8. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt): 
-`\ `
+8. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt): \
 ` objekt `\
     `methode1; `\
     `methode2`
