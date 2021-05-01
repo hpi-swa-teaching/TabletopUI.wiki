@@ -2,7 +2,7 @@
 ` 1. Methodennamen mit Parameter -> Dabei immer Präfix [a|an] für Parameter wie zB. aString, anObject`\
  `2 - n. Kommentar`\
  `n+1. Zeile leerlassen`\
- `n+2. Methodencode`\
+ `n+2. Methodencode`
 
 2. Letzte Zeile einer Funktion mit keinem Punkt. 
 
@@ -16,10 +16,11 @@
 
 7. Keine Datentypen in Methodennamen 
 
-8. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt): \ 
+8. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt): 
+`\ `
 ` objekt `\
     `methode1; `\
-    `methode2`\
+    `methode2`
 
 9. Cascades immer wenn nötig benutzen 
 
