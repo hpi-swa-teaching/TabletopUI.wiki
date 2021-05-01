@@ -12,7 +12,7 @@
 
 5. Hardgecodede Daten als Konstanten wenn möglich auf Instanz-, sonst auf Klassenseite / Klassenmethoden 
 
-6. Konstruktoren nicht mit with:with:with:...sondern withPosition: aPoint name: aString etc.
+6. Konstruktoren nicht mit `with:with:with:` sondern `withPosition: aPoint name: aString` etc.
 
 7. Keine Datentypen in Methodennamen 
 
