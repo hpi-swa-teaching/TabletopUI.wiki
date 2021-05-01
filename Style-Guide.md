@@ -28,18 +28,18 @@
 11. In Schleifen haben Variablen auch die Vorsilbe “a” oder “an” (wie in Parametern) \
  Bsp: `self submorphs do: [:aMorph | …]` und nicht `self submorphs do: [:morph | ...]` 
 
-12. Klammern bei Code über mehrere Zeilen wie folgt: (Smalltalk-style brackets) 
-` self submorphs do: [:aMorph | `
+12. Klammern bei Code über mehrere Zeilen wie folgt: (Smalltalk-style brackets) \
+` self submorphs do: [:aMorph | `\
     `code] `
 
-13. Leerzeile zwischen super und eigentlichem Code:
+13. Leerzeile zwischen super und eigentlichem Code: \
 `super initialize.`
  `\`
 `code`
 
 14. Leerzeile vor dem Return und Leerzeichen nach dem `^`-Zeichen 
 
-15. Leerzeichen bei Punkten: 
+15. Leerzeichen bei Punkten: \
 `(10 @ 5) `
 
 16. False / True-Statements: 
