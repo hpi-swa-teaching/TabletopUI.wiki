@@ -29,11 +29,11 @@
  Bsp: `self submorphs do: [:aMorph | …]` und nicht `self submorphs do: [:morph | ...]` 
 
 12. Klammern bei Code über mehrere Zeilen wie folgt: (Smalltalk-style brackets) \
-` self submorphs do: [:aMorph | `\
+` self submorphs do: [:aMorph | ` \
     `code] `
 
 13. Leerzeile zwischen super und eigentlichem Code: \
-`super initialize.`\\
+`super initialize.`\ \
 `code`
 
 14. Leerzeile vor dem Return und Leerzeichen nach dem `^`-Zeichen 
