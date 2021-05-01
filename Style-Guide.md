@@ -1,8 +1,8 @@
 1. Methodenaufbau: \
-` 1. Methodennamen mit Parameter -> Dabei immer Präfix [a|an] für Parameter wie zB. aString, anObject`\
- `2 - n. Kommentar`\
- `n+1. Zeile leerlassen`\
- `n+2. Methodencode`
+ 1. `Methodennamen mit Parameter -> Dabei immer Präfix [a|an] für Parameter wie zB. aString, anObject`\
+ 2 - n. `Kommentar`\
+ n+1. `Zeile leerlassen`\
+ n+2. `Methodencode`
 
 2. Letzte Zeile einer Funktion mit keinem Punkt. 
 
