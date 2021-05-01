@@ -1,12 +1,9 @@
-
-
-
 1. Methodenaufbau: \
- Erste Zeile: Methodennamen mit Parameter \
- -> Dabei immer Präfix [a|an] für Parameter wie zB. aString, anObject \
- 2 - n.Zeile : Kommentar \
- n+1. Zeile: Zeile leerlassen \
- n+2. Zeile Methodencode \
+` Erste Zeile: Methodennamen mit Parameter \`
+ `-> Dabei immer Präfix [a|an] für Parameter wie zB. aString, anObject \`
+ `2 - n.Zeile : Kommentar \`
+ `n+1. Zeile: Zeile leerlassen \`
+ `n+2. Zeile Methodencode \`
 
 2. Letzte Zeile einer Funktion mit keinem Punkt. \
 
@@ -20,9 +17,9 @@
 7. Keine Datentypen in Methodennamen \
 
 8. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt): \
- objekt \
-    methode1; \
-    methode2
+` objekt \`
+    `methode1; \`
+    `methode2`
 9. Cascades immer wenn nötig benutzen \
 
 10. Bei Blöcken keine Leerzeichen zwischen Blockinhalt und Blockklammern. \
@@ -31,28 +28,28 @@
  Bsp: self submorphs do: [:aMorph | …] und nicht self submorphs do: [:morph | ...] \
 
 12. Klammern bei Code über mehrere Zeilen wie folgt: (Smalltalk-style brackets) \
- self submorphs do: [:aMorph | \
-    code] \
- \
+` self submorphs do: [:aMorph | \`
+    `code] \`
+ `\`
 
 13. Leerzeile zwischen super und eigentlichem Code:        \
-super initialize. \
- \
-code \
+`super initialize. \`
+ `\`
+`code \`
 
 14. Leerzeile vor dem Return und Leerzeichen nach dem ^-Zeichen \
 
-15. Leerzeichen bei Punkten: (10 @ 5) \
+15. Leerzeichen bei Punkten: `(10 @ 5) \`
 
 16. False / True-Statements: \
- \
-(expression) ifTrue: [	 \
-	code]. \
-ifFalse: [ \
-	code] \
+` \`
+`(expression) ifTrue: [	 \`
+	`code]. \`
+`ifFalse: [ \`
+	`code] \`
 
 17. logische and-and-Verknüpfungen: \
- \
-(expression) and: [	 \
-	expression] and: [ \
-	expression]
+` \`
+`(expression) and: [	 \`
+	`expression] and: [ \`
+	`expression]`
