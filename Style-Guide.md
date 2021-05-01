@@ -42,15 +42,13 @@
 15. Leerzeichen bei Punkten: \
 `(10 @ 5) `
 
-16. False / True-Statements: 
-` \`
+16. False / True-Statements: \
 `(expression) ifTrue: [	 `\
 	`code]. `\
 `ifFalse: [ `\
 	`code] `
 
-17. logische and-and-Verknüpfungen: 
-` \`
+17. logische and-and-Verknüpfungen: \
 `(expression) and: [	 `\
 	`expression] and: [ `\
 	`expression]`
