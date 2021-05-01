@@ -13,12 +13,14 @@
 5. Hardgecodede Daten als Konstanten wenn möglich auf Instanz-, sonst auf Klassenseite / Klassenmethoden 
 
 6. Konstruktoren nicht mit with:with:with:...sondern withPosition: aPoint name: aString etc.
+
 7. Keine Datentypen in Methodennamen 
 
-8. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt):\ 
+8. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt): \ 
 ` objekt `\
     `methode1; `\
     `methode2`\
+
 9. Cascades immer wenn nötig benutzen 
 
 10. Bei Blöcken keine Leerzeichen zwischen Blockinhalt und Blockklammern. 
