@@ -44,13 +44,13 @@
 
 16. False / True-Statements: 
 ` \`
-`(expression) ifTrue: [	 `
-	`code]. `
-`ifFalse: [ `
+`(expression) ifTrue: [	 `\
+	`code]. `\
+`ifFalse: [ `\
 	`code] `
 
 17. logische and-and-Verknüpfungen: 
 ` \`
-`(expression) and: [	 \`
-	`expression] and: [ \`
+`(expression) and: [	 `\
+	`expression] and: [ `\
 	`expression]`
