@@ -40,7 +40,7 @@ self submorphs do: [:aMorph |
     code]
 ```
 
-13. Leerzeile zwischen super und eigentlichem Code: \
+13. Leerzeile zwischen super und eigentlichem Code: 
 ```
 super initialize.
 
