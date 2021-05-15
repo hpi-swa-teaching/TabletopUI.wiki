@@ -64,3 +64,13 @@ ifFalse: [
 (expression) and: [
     expression] and: [
     expression]
+```
+18.
+a. Methodenbenennung mit einem Parameter
+```
+insertAt: aPoint
+```
+b. Methodenbenennung mit mehr als einem Parameter
+```
+insertTile: aTile atPosition: aPoint
+```
