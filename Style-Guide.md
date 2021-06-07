@@ -13,7 +13,7 @@
 
 4. Initialize der Variablen stets in der initialize-Methode der Klasse (möglichst lazy init vermeiden). 
 
-5. Hardgecodede Daten als Konstanten wenn möglich auf Instanz-, sonst auf Klassenseite / Klassenmethoden 
+5. Hardgecodede Daten als Konstanten wenn möglich auf Instanz-, sonst auf Klassenseite / Klassenmethoden.
 
 6. Konstruktoren nicht mit `with:with:with:` sondern `withPosition: aPoint name: aString` etc.
 
