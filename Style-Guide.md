@@ -72,5 +72,5 @@ insertAt: aPoint
 ```
 b. Methodenbenennung mit mehr als einem Parameter
 ```
-insertTile: aTile atPosition: aPoint
+insertTile: aTile position: aPoint
 ```
