@@ -1,0 +1,1 @@
+![](https://github.com/hpi-swa-teaching/TabletopUI/blob/main/documentation/class-diagram.png)
